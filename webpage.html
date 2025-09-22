@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Login</title>
+    <link rel="stylesheet" href="webpage.css">
+</head>
+<body>
+    <!--Το facebook που θα φτιάξουμε αποτελείται από 2 μεγάλους οριζόντιους χώρους.-->
+        <header>    <!--Μέσα το header έχει 2 εσωτερικούς χώρους. Ο ένας χώρος αφορά το facebook logo και ο άλλος χώρος αφορά την φόρμα για το login.-->
+            <div class="container">       <!--Θα πάω μέσα στο header και θα φτιάξω μία κλάση container(=κρατά όλα τα στοιχεία της ιστοσελίδας μου σωστά διαταγμένα και στο κέντρο), καθώς δεν χρειάζεται να μπει και το μπλε χρώμα μέσα στο container αφού περισεύει απέξω, διότι μόνο τα στοιχεία που είναι κεντραρισμένα με ίσες αποστάσεις θέλω να βρίσκονται μέσα σε αυτό το container.-->
+            <div id="logo">     <!--Μέσα στο header το πάνω μέρος της ιστοσελίδας αποτελείται από τον χώρο για το logo.-->
+                <img src="fblogo.jpg" alt="facebook">   <!--Η εικόνα του facebook logo μπαίνει μέσα στο div αυτό που αφορά την δέσμευση του πρώτου χώρου για το logo της ιστοσελίδας.-->  
+            </div>
+            <div id="login">    <!--Μέσα στο login (που είναι ο δέυτερος χώρος του header) φτιάχνω μία φόρμα και μέσα σε αυτή την φόρμα δημιουργώ έναν πίνακα.-->
+                <form>
+                    <table>     <!--Ο πίνακας αποτελείται από 3 γραμμές με 3 στήλες η κάθε γραμμή.-->
+                        <tr>
+                            <td id="email">Email or Phone</td>
+                            <td id="password">Password</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td class="move"><input type="text" id="extra2"></td>
+                            <td class="move"><input type="password" id="extra"></td>
+                            <td id="movelogin"><input type="submit" value="Log in" id="dekor"></td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td id="ps"><a id="change" href="#">forgotten password?</a></td>
+                            <td></td>
+                        </tr>
+                    </table>
+                </form>
+            </div>
+            </div>      <!--Εδώ κλείνει η κλάση container, δηλαδή πριν κλείσει το header, αφού το μπλε χρώμα δεν θα συμπεριλαμβάνεται μέσα στο container, καθώς προεξέχει κι βγαίνει εκτός container κι επειδή μας ενδιαφέρουν μόνο τα στοιχεία που βρίσκονται μέσα στο container κεντραρισμένα.-->
+            </header>  
+            <main>    <!--Έξω από την κλάση container φτιάχνω έναν καινούργιο μεγάλο χώρο, ο οποίος θα μπει ακριβώς από κάτω από το header και αυτός ο μεγάλος χώρος αποτελείται από 2 εσωτερικούς χώρους.-->
+            <div class="container">     <!--Μέσα στην main χρησιμοποιώ ξανά την κλάση container που έχω κρατημένη από την πρώτη χρήση της κλάσης container κι έτσι δεν χρειάζεται να ξαναγράψω στην css τα ίδια, αφού τα κρατάει από την πρώτη χρήση της κλάσης container.-->
+                <div id="connect">      <!--Ο πρώτος εσωτερικός χώρος μέσα στoν μεγάλο εσωτερικό χώρο που είναι η main.-->
+                    <h2>Facebook helps you connect and share with the people in your life.</h2>
+                    <img src="login.png" alt="login">   <!--Προσθήκη εικόνας κάτω από το κείμενο.-->
+                </div>
+                <div id="signup">      <!--Ο δεύτερος εσωτερικός χώρος μέσα στον μεγάλο χώρο που είναι η main.-->
+                    <h1>Create an account</h1>
+                    <p>It's free and always will be.</p>
+                    <form>      <!--Η συγκεκριμένη φόρμα περιέχει έναν πίνακα μέσα για το login.-->
+                        <table>
+                            <tr>
+                                <td id="fname"><input type="text" placeholder="First Name" class="wide"></td>
+                                <td><input type="text" placeholder="Last Name" class="wide"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2"><input type="text" placeholder="Mobile number or email address" class="wide"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2"><input type="password" placeholder="New Password" class="wide"></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" id="day">
+                                Birthdate<br><input type="date">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" class="size">
+                                    <label><input type="radio" name="fylo">Male</label>
+                                    <label><input type="radio" name="fylo" id="fem">Female</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="2" id="movebtn">
+                                    <input type="submit" value="Create an account" id="dekorbtn">
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                </div>
+            </div>      <!--Εδώ κλείνει το div της κλάσης container για τον χώρο που αφορά την main.-->
+            </main>
+</body>
+</html>
